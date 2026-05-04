@@ -282,7 +282,11 @@
     <ClInclude Include="ThirdParty\VulkanMemoryAllocator\vk_mem_alloc_to_string.hpp" />
   </ItemGroup>
   <ItemGroup>
+    <None Include=".gitattributes" />
+    <None Include=".gitignore" />
     <None Include="GameVK.slnx" />
+    <None Include="imgui.ini" />
+    <None Include="README.md" />
     <None Include="Shaders\CompileShaders.ps1" />
     <None Include="Shaders\Source\Gradient.comp.glsl">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</ExcludedFromBuild>

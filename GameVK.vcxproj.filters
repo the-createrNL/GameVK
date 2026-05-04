@@ -52,6 +52,9 @@
     <Filter Include="Source\Chapter-03">
       <UniqueIdentifier>{18b4c861-826f-4729-8406-aa30468db42e}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Project">
+      <UniqueIdentifier>{07037283-eded-4b84-a19a-75881eb85b19}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Source\main.cpp">
@@ -259,7 +262,6 @@
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <None Include="GameVK.slnx" />
     <None Include="ThirdParty\VkBoot\VkBootstrapFeatureChain.inl">
       <Filter>ThirdParty\VkBoot</Filter>
     </None>
@@ -274,6 +276,21 @@
     </None>
     <None Include="Shaders\Source\Sky.comp.glsl">
       <Filter>Shaders\Source</Filter>
+    </None>
+    <None Include="README.md">
+      <Filter>Project</Filter>
+    </None>
+    <None Include=".gitattributes">
+      <Filter>Project</Filter>
+    </None>
+    <None Include=".gitignore">
+      <Filter>Project</Filter>
+    </None>
+    <None Include="GameVK.slnx">
+      <Filter>Project</Filter>
+    </None>
+    <None Include="imgui.ini">
+      <Filter>Project</Filter>
     </None>
   </ItemGroup>
 </Project>
