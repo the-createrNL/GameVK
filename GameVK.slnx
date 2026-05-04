@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GameVK.vcxproj" Id="3df60638-9604-4c9e-b177-23488071e5b0" />
+</Solution>

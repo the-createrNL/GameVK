@@ -1,0 +1,279 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{ad98cadb-9810-4f31-a4a6-c2b1395cb4ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Window">
+      <UniqueIdentifier>{857a787b-4ac3-459c-b5a6-e47d26738987}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Common">
+      <UniqueIdentifier>{774f3de8-78f9-462e-8c6a-554daccdca1b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdParty">
+      <UniqueIdentifier>{51bcc645-3065-4310-aab8-d5001b13317a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdParty\imgui">
+      <UniqueIdentifier>{c4bb3b66-103c-4d43-a6b7-0abf6db02037}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdParty\Vulkan">
+      <UniqueIdentifier>{cdbe277d-8b93-4bb6-afeb-43611a466484}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders">
+      <UniqueIdentifier>{abec9739-a556-4983-b9a4-11a2ec75bb74}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets">
+      <UniqueIdentifier>{e79bdaa5-f417-48ba-91d7-878530dd667e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdParty\VkBoot">
+      <UniqueIdentifier>{f060ecd4-7bed-448a-96a8-930788ad47d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdParty\VulkanMemoryAllocator">
+      <UniqueIdentifier>{ddbeaf59-e4be-4f66-b99d-193e64cb12d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Timer">
+      <UniqueIdentifier>{07302b52-75e8-443b-b812-da6d559afa6b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\VulkanTools">
+      <UniqueIdentifier>{cd61ecc7-aa66-430f-83f7-7d1842b53cbf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Chapter-01">
+      <UniqueIdentifier>{c374137d-0c88-4c76-9a07-7b5a5afc712d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Chapter-00">
+      <UniqueIdentifier>{4205a4e6-1ab2-4e71-8a91-11cd85ca05bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Chapter-02">
+      <UniqueIdentifier>{e54f63fc-5ccb-407c-ac57-95b430680ef1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders\Source">
+      <UniqueIdentifier>{e2a85443-8794-4803-aec0-6a742d02cac3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Chapter-03">
+      <UniqueIdentifier>{18b4c861-826f-4729-8406-aa30468db42e}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source\main.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui.cpp">
+      <Filter>ThirdParty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui_demo.cpp">
+      <Filter>ThirdParty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui_draw.cpp">
+      <Filter>ThirdParty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui_impl_sdl3.cpp">
+      <Filter>ThirdParty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui_impl_vulkan.cpp">
+      <Filter>ThirdParty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui_tables.cpp">
+      <Filter>ThirdParty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui_widgets.cpp">
+      <Filter>ThirdParty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\Vulkan\vulkan.cppm">
+      <Filter>ThirdParty\Vulkan</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\Vulkan\vulkan_video.cppm">
+      <Filter>ThirdParty\Vulkan</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\VkBoot\VkBootstrap.cpp">
+      <Filter>ThirdParty\VkBoot</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Common\GameVK.Common.ixx">
+      <Filter>Source\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Window\GameVK.Window.ixx">
+      <Filter>Source\Window</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Chapter-00\GameVK.00.Engine.ixx">
+      <Filter>Source\Chapter-00</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Window\GameVK.Window.cpp">
+      <Filter>Source\Window</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Chapter-00\GameVK.00.Engine-Self.ixx">
+      <Filter>Source\Chapter-00</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Chapter-00\GameVK.00.Engine.cpp">
+      <Filter>Source\Chapter-00</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Chapter-00\GameVK.00.Engine-Self.cpp">
+      <Filter>Source\Chapter-00</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Timer\GameVK.Timer.ixx">
+      <Filter>Source\Timer</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Timer\GameVK.Timer.cpp">
+      <Filter>Source\Timer</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools.ixx">
+      <Filter>Source\VulkanTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Initializers.ixx">
+      <Filter>Source\VulkanTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Initializers.cpp">
+      <Filter>Source\VulkanTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Types.cpp">
+      <Filter>Source\VulkanTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Types.ixx">
+      <Filter>Source\VulkanTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Utils.cpp">
+      <Filter>Source\VulkanTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Utils.ixx">
+      <Filter>Source\VulkanTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Chapter-02\GameVK.02.Engine.cpp">
+      <Filter>Source\Chapter-02</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Chapter-02\GameVK.02.Engine.ixx">
+      <Filter>Source\Chapter-02</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Chapter-02\GameVK.02.Engine-Self.cpp">
+      <Filter>Source\Chapter-02</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Chapter-02\GameVK.02.Engine-Self.ixx">
+      <Filter>Source\Chapter-02</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Common\GameVK.Common.cpp">
+      <Filter>Source\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Chapter-01\GameVK.01.Engine.cpp">
+      <Filter>Source\Chapter-01</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Chapter-01\GameVK.01.Engine.ixx">
+      <Filter>Source\Chapter-01</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Chapter-01\GameVK.01.Engine-Self.cpp">
+      <Filter>Source\Chapter-01</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Chapter-01\GameVK.01.Engine-Self.ixx">
+      <Filter>Source\Chapter-01</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\VulkanMemoryAllocator\vk_mem_alloc.cppm">
+      <Filter>ThirdParty\VulkanMemoryAllocator</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Descriptors.cpp">
+      <Filter>Source\VulkanTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Descriptors.ixx">
+      <Filter>Source\VulkanTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Pipeline.cpp">
+      <Filter>Source\VulkanTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Pipeline.ixx">
+      <Filter>Source\VulkanTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Chapter-03\GameVK.03.Engine-Self.ixx">
+      <Filter>Source\Chapter-03</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Chapter-03\GameVK.03.Engine.cpp">
+      <Filter>Source\Chapter-03</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Chapter-03\GameVK.03.Engine.ixx">
+      <Filter>Source\Chapter-03</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Chapter-03\GameVK.03.Engine-Self.cpp">
+      <Filter>Source\Chapter-03</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ThirdParty\imgui\imconfig.h">
+      <Filter>ThirdParty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\imgui\imgui.h">
+      <Filter>ThirdParty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\imgui\imgui_impl_sdl3.h">
+      <Filter>ThirdParty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\imgui\imgui_impl_vulkan.h">
+      <Filter>ThirdParty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\imgui\imgui_internal.h">
+      <Filter>ThirdParty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\imgui\imstb_rectpack.h">
+      <Filter>ThirdParty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\imgui\imstb_textedit.h">
+      <Filter>ThirdParty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\imgui\imstb_truetype.h">
+      <Filter>ThirdParty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\VkBoot\VkBootstrap.h">
+      <Filter>ThirdParty\VkBoot</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\VkBoot\VkBootstrapDispatch.h">
+      <Filter>ThirdParty\VkBoot</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\VkBoot\VkBootstrapFeatureChain.h">
+      <Filter>ThirdParty\VkBoot</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Common\GameVK.Common.h">
+      <Filter>Source\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\VulkanMemoryAllocator\vk_mem_alloc.h">
+      <Filter>ThirdParty\VulkanMemoryAllocator</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\VulkanMemoryAllocator\vk_mem_alloc.hpp">
+      <Filter>ThirdParty\VulkanMemoryAllocator</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\VulkanMemoryAllocator\vk_mem_alloc_enums.hpp">
+      <Filter>ThirdParty\VulkanMemoryAllocator</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\VulkanMemoryAllocator\vk_mem_alloc_funcs.hpp">
+      <Filter>ThirdParty\VulkanMemoryAllocator</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\VulkanMemoryAllocator\vk_mem_alloc_handles.hpp">
+      <Filter>ThirdParty\VulkanMemoryAllocator</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\VulkanMemoryAllocator\vk_mem_alloc_imported.hpp">
+      <Filter>ThirdParty\VulkanMemoryAllocator</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\VulkanMemoryAllocator\vk_mem_alloc_raii.hpp">
+      <Filter>ThirdParty\VulkanMemoryAllocator</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\VulkanMemoryAllocator\vk_mem_alloc_static_assertions.hpp">
+      <Filter>ThirdParty\VulkanMemoryAllocator</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\VulkanMemoryAllocator\vk_mem_alloc_structs.hpp">
+      <Filter>ThirdParty\VulkanMemoryAllocator</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\VulkanMemoryAllocator\vk_mem_alloc_to_string.hpp">
+      <Filter>ThirdParty\VulkanMemoryAllocator</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="GameVK.slnx" />
+    <None Include="ThirdParty\VkBoot\VkBootstrapFeatureChain.inl">
+      <Filter>ThirdParty\VkBoot</Filter>
+    </None>
+    <None Include="Shaders\CompileShaders.ps1">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Source\Gradient.comp.glsl">
+      <Filter>Shaders\Source</Filter>
+    </None>
+    <None Include="Shaders\Source\GradientColor.comp.glsl">
+      <Filter>Shaders\Source</Filter>
+    </None>
+    <None Include="Shaders\Source\Sky.comp.glsl">
+      <Filter>Shaders\Source</Filter>
+    </None>
+  </ItemGroup>
+</Project>
