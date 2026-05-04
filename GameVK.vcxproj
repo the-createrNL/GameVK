@@ -151,99 +151,99 @@
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Source\Chapter-00\GameVK.00.Engine-Self.cpp">
+    <ClCompile Include="Source\Chapters\Chapter-00\GameVK.00.Engine-Self.cpp">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
     </ClCompile>
-    <ClCompile Include="Source\Chapter-00\GameVK.00.Engine-Self.ixx">
+    <ClCompile Include="Source\Chapters\Chapter-00\GameVK.00.Engine-Self.ixx">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
     </ClCompile>
-    <ClCompile Include="Source\Chapter-00\GameVK.00.Engine.cpp">
+    <ClCompile Include="Source\Chapters\Chapter-00\GameVK.00.Engine.cpp">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
     </ClCompile>
-    <ClCompile Include="Source\Chapter-01\GameVK.01.Engine-Self.cpp">
+    <ClCompile Include="Source\Chapters\Chapter-01\GameVK.01.Engine-Self.cpp">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
     </ClCompile>
-    <ClCompile Include="Source\Chapter-01\GameVK.01.Engine-Self.ixx">
+    <ClCompile Include="Source\Chapters\Chapter-01\GameVK.01.Engine-Self.ixx">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
     </ClCompile>
-    <ClCompile Include="Source\Chapter-01\GameVK.01.Engine.cpp">
+    <ClCompile Include="Source\Chapters\Chapter-01\GameVK.01.Engine.cpp">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
     </ClCompile>
-    <ClCompile Include="Source\Chapter-01\GameVK.01.Engine.ixx">
+    <ClCompile Include="Source\Chapters\Chapter-01\GameVK.01.Engine.ixx">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
     </ClCompile>
-    <ClCompile Include="Source\Chapter-02\GameVK.02.Engine-Self.cpp">
+    <ClCompile Include="Source\Chapters\Chapter-02\GameVK.02.Engine-Self.cpp">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
     </ClCompile>
-    <ClCompile Include="Source\Chapter-02\GameVK.02.Engine-Self.ixx">
+    <ClCompile Include="Source\Chapters\Chapter-02\GameVK.02.Engine-Self.ixx">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
     </ClCompile>
-    <ClCompile Include="Source\Chapter-02\GameVK.02.Engine.cpp">
+    <ClCompile Include="Source\Chapters\Chapter-02\GameVK.02.Engine.cpp">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
     </ClCompile>
-    <ClCompile Include="Source\Chapter-02\GameVK.02.Engine.ixx">
+    <ClCompile Include="Source\Chapters\Chapter-02\GameVK.02.Engine.ixx">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
     </ClCompile>
-    <ClCompile Include="Source\Chapter-03\GameVK.03.Engine-Self.cpp" />
-    <ClCompile Include="Source\Chapter-03\GameVK.03.Engine-Self.ixx" />
-    <ClCompile Include="Source\Chapter-03\GameVK.03.Engine.cpp" />
-    <ClCompile Include="Source\Chapter-03\GameVK.03.Engine.ixx" />
+    <ClCompile Include="Source\Chapters\Chapter-03\GameVK.03.Engine-Self.cpp" />
+    <ClCompile Include="Source\Chapters\Chapter-03\GameVK.03.Engine-Self.ixx" />
+    <ClCompile Include="Source\Chapters\Chapter-03\GameVK.03.Engine.cpp" />
+    <ClCompile Include="Source\Chapters\Chapter-03\GameVK.03.Engine.ixx" />
     <ClCompile Include="Source\Common\GameVK.Common.cpp" />
-    <ClCompile Include="Source\Timer\GameVK.Timer.cpp" />
-    <ClCompile Include="Source\Timer\GameVK.Timer.ixx" />
-    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Descriptors.cpp" />
-    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Descriptors.ixx" />
-    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Initializers.cpp" />
-    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Initializers.ixx" />
-    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Pipeline.cpp" />
-    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Pipeline.ixx" />
-    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Types.cpp" />
-    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Types.ixx" />
-    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Utils.cpp" />
-    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools-Utils.ixx" />
-    <ClCompile Include="Source\VulkanTools\GameVK.VulkanTools.ixx" />
-    <ClCompile Include="Source\Window\GameVK.Window.cpp" />
-    <ClCompile Include="Source\Chapter-00\GameVK.00.Engine.ixx">
+    <ClCompile Include="Source\Tools\Timer\GameVK.Timer.cpp" />
+    <ClCompile Include="Source\Tools\Timer\GameVK.Timer.ixx" />
+    <ClCompile Include="Source\Tools\VulkanTools\GameVK.VulkanTools-Descriptors.cpp" />
+    <ClCompile Include="Source\Tools\VulkanTools\GameVK.VulkanTools-Descriptors.ixx" />
+    <ClCompile Include="Source\Tools\VulkanTools\GameVK.VulkanTools-Initializers.cpp" />
+    <ClCompile Include="Source\Tools\VulkanTools\GameVK.VulkanTools-Initializers.ixx" />
+    <ClCompile Include="Source\Tools\VulkanTools\GameVK.VulkanTools-Pipeline.cpp" />
+    <ClCompile Include="Source\Tools\VulkanTools\GameVK.VulkanTools-Pipeline.ixx" />
+    <ClCompile Include="Source\Tools\VulkanTools\GameVK.VulkanTools-Types.cpp" />
+    <ClCompile Include="Source\Tools\VulkanTools\GameVK.VulkanTools-Types.ixx" />
+    <ClCompile Include="Source\Tools\VulkanTools\GameVK.VulkanTools-Utils.cpp" />
+    <ClCompile Include="Source\Tools\VulkanTools\GameVK.VulkanTools-Utils.ixx" />
+    <ClCompile Include="Source\Tools\VulkanTools\GameVK.VulkanTools.ixx" />
+    <ClCompile Include="Source\Tools\Window\GameVK.Window.cpp" />
+    <ClCompile Include="Source\Chapters\Chapter-00\GameVK.00.Engine.ixx">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
     </ClCompile>
     <ClCompile Include="Source\Common\GameVK.Common.ixx" />
-    <ClCompile Include="Source\Window\GameVK.Window.ixx" />
+    <ClCompile Include="Source\Tools\Window\GameVK.Window.ixx" />
     <ClCompile Include="Source\main.cpp" />
     <ClCompile Include="ThirdParty\imgui\imgui.cpp" />
     <ClCompile Include="ThirdParty\imgui\imgui_demo.cpp" />
